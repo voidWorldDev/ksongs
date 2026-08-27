@@ -1,0 +1,9 @@
+{
+  "include": ["main.py", "config", "pipeline"],
+  "executionEnvironments": [
+    {
+      "root": ".",
+      "extraPaths": ["."]
+    }
+  ]
+}
